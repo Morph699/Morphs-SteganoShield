@@ -1,6 +1,6 @@
-<img width="1024" height="1536" alt="SteganoShield" src="https://github.com/user-attachments/assets/5e7bfbf4-b478-4c38-acbe-b8262f5dbc9b" />
+<img width="864" height="1152" alt="image" src="https://github.com/user-attachments/assets/c0db56ed-3c9f-4b8d-8047-6a32cb862fcb" />
 
-# Morphs SteganoShield: Technical Architectural Description
+### Morphs SteganoShield: 
 
 ### 1. Overview & System Mission
 **Morphs SteganoShield** is an air-gapped, zero-telemetry steganographic security suite designed to weave encrypted data into lossless digital images. Operating entirely in local system RAM with zero cloud dependencies, the engine embeds UTF-8 text or arbitrary binary files directly into the spatial pixel bitplanes of digital carriers without introducing perceptible visual artifacts.
@@ -50,17 +50,3 @@ SteganoShield provides real-time forensic inspection tools to audit image integr
 
 * **Pixel Difference Heatmap Visualizer:** Computes per-pixel absolute deltas between the unaltered carrier and the encoded Stegano-PNG. Altered bitplanes are amplified $20\times$ in high-contrast cyan/amber (`#38BDF8`), while untouched pixels remain deep obsidian (`#05131E`).
 * **LSB Randomness Variance Radar:** Computes bit distribution across all color planes, displaying live variance metrics ($\sigma$), carrier-to-payload saturation percentages, and an automated Visual Anomaly Score (Undetectable, Nominal, or Elevated).
-
----
-
-### 6. Deployment Environments & Platform Specifications
-
-| Feature / Metric | Web / Mobile Hybrid Edition (`steganoshield.html`) | Windows Desktop Edition (`SteganoShield_updated.ps1`) |
-| :--- | :--- | :--- |
-| **Runtime Target** | Modern Web Browsers, PWA, Android WebViews | Windows PowerShell 5.1+ / .NET 4.5+ (PS2EXE Ready) |
-| **GUI Framework** | CSS3 Flexbox/Grid + HTML5 Canvas API | System.Windows.Forms + Native GDI+ Graphics |
-| **Cryptographic Core** | WebCrypto API (`window.crypto.subtle`) | `System.Security.Cryptography.Aes` + C# Native PRNG |
-| **Workspace Layout** | Tabbed Workspaces (Encrypt, Decrypt, Radar) | Dual-Column Chassis with Side-by-Side Dual Viewports |
-| **Export Engine** | `UniversalDownloader` (Web Share / Blob / Anchor) | Direct Stream Disk Commit via `SaveFileDialog` |
-| **Theme System** | 10 High-Contrast Themes (WCAG AAA Compliant) | 10 High-Contrast Themes with Dynamic GDI+ Repainting |
-| **Telemetry / Logging** | Volatile `sessionStorage` with TXT/Clipboard export | Synchronized `RichTextBox` Audit Log with Export |
